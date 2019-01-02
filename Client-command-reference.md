@@ -23,9 +23,9 @@
 | hud_nextmap | 0/1/2 | Enable/disable nextmap show in the hud on the map end.<br>**0** turn off nextmap show in hud.<br>**1** show nextmap for about 30 seconds starting from 60 till the end.<br>**2** show nextmap last 60 seconds of the map. |
 | hud_timer | 0/1/2/3 | Enable/disable show of timer in hud.<br>Timer has three modes:<br>**0** will turn timer off,<br>**1** will show time left on current map,<br>**2** will show time passed on current map,<br>**3** will show your PC local time.<br>Timer will get map time limit directly from server rules, so it will work on most servers.<br>It will not work on some servers where paranoid admins removed server rules.<br>Also it will not display left time if there is no time limit on server. |
 | hud_weapon | 0/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
-| cl_forceemenymodels | "model1;model2..." | List of models for replacing enemy models.<br>If you don't like various custom player models that servers likes to upload you can use `cl_forceemenymodels "zombie;scientist;robo;recon;hgrunt;helmet;gordon;gman;gina;barney"` to force using of default model. |
+| cl_forceemenymodels | "model1;<br>model2..." | List of models for replacing enemy models.<br>If you don't like various custom player models that servers likes to upload you can use `cl_forceemenymodels "zombie;scientist;robo;recon;hgrunt;helmet;gordon;gman;gina;barney"` to force using of default model. |
 | cl_forceemenycolors | "color1 color2"<br>*E.g. "90 30"* | Top and bottom colors for enemy colors replacing. |
-| cl_forceteammatesmodel | "model1;model2..." | List of models for replacing teammates models. |
+| cl_forceteammatesmodel | "model1;<br>model2..." | List of models for replacing teammates models. |
 | cl_forceteammatescolors | "color1 color2" | Top and bottom colors for teammates colors replacing. |
 | engine_fix_fpsbug | 0/1 | Enable/disable fix of FPS bug in the engine. This will fix moving slowdown on certain FPS values. Default on. |
 | engine_snapshot_hook | 0/1 | Enable/disable intercepting of "snapshot" command and perfom custom processing (saving to jpeg format and with custom names). Default on. |
