@@ -21,10 +21,10 @@ The project was started by @LevShisterov on [AGHL.ru](http://aghl.ru/forum/viewt
 - Bunnyhopping is enabled
 - Selfgauss can be disabled
 - Welcome camera mode - player is put in semi-spectator mode on connect and can exit from it with MOUSE1
+- HTML and Unicode MOTD for bugfixed clients
 - Spectator mode fixes
 - Invisible model fix
 - UTF-8 support fixes
-- HTML and Unicode MOTD for bugfixed clients
 - And many-many-many more bugfixes
 
 Full changelog: [LevShisterov/BugfixedHL/Readme.txt](https://raw.githubusercontent.com/LevShisterov/BugfixedHL/master/Readme.txt)
