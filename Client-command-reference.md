@@ -60,8 +60,8 @@
 | Command | Arguments | Comment |
 | --- | --- | --- |
 | about | *none* | Prints information about client library. |
-| customtimer | <interval in seconds> [timer number 1\|2] | This command will start countdown of custom timer from specified second to zero and will emit sound "bell" when timer will reach 0.<br>There are two undependent custom timers. If timer number isn't specified it is assumed 1. |
-| forcemodel | <slot number or player name> [model name] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Model name, if specified, will be used for model replacement on given player. If empty, will reset model replacement. |
-| forcecolors | <slot number or player name> [top and bottom colors] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Top and bottom colors, for example "90 30" (could be used without quotes too). If specified, will be used for colors replacement on given player. If empty, will reset colors replacement. |
+| customtimer | \<interval in seconds\> [timer number 1\|2] | This command will start countdown of custom timer from specified second to zero and will emit sound "bell" when timer will reach 0.<br>There are two undependent custom timers. If timer number isn't specified it is assumed 1. |
+| forcemodel | \<slot number or player name\> [model name] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Model name, if specified, will be used for model replacement on given player. If empty, will reset model replacement. |
+| forcecolors | \<slot number or player name\> [top and bottom colors] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Top and bottom colors, for example "90 30" (could be used without quotes too). If specified, will be used for colors replacement on given player. If empty, will reset colors replacement. |
 | snapshot | *none* | If engine_snapshot_hook is 1 this command creates snapshots with customizable names and formats. By default screenshots are placed in /results/year-month/ folder in jpeg format. |
 | cl_messages_dump | *none* | Dumps currently registered user messages with their ids and lengths. Mostly needed for developers. |
