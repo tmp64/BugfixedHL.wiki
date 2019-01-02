@@ -1,3 +1,8 @@
+## Menu
+- [Console variables](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#console-variables)
+- [VGUI2 Console variables](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#vgui2-console-variables)
+- [Console commands](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#console-commands)
+
 ## Console variables
 | Variable | Values | Comment |
 | --- | --- | --- |
