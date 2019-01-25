@@ -6,7 +6,7 @@
   - [Player models](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#player-models)
   - [Snapshots and game results](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#snapshots-and-game-results)
   - [VGUI2](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#vgui2)
-  - [Misc](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#mics)
+  - [Misc](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#misc)
 
 ## Console commands
 | Command | Arguments | Comment |
@@ -79,7 +79,7 @@
 | hud_textvgui | 0/1 | Experimental option that redirects `pfnDrawString` and `pfnDrawCharacter` to vgui2::ISurface. That removes color blending from fonts but may draw charachters incorrectly. Requires game restart. |
 | cl_enable_html_motd | 0/1 | Whether or not servers can send HTML MOTD to the client. |
 
-### Mics
+### Misc
 | Variable | Values | Comment |
 | --- | --- | --- |
 | engine_fix_fpsbug | 0/1 | Enable/disable fix of FPS bug in the engine. This will fix moving slowdown on certain FPS values. Default on. |
