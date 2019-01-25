@@ -76,7 +76,7 @@
 | hud_scoreboard_effsort | 0/1 | Enables/disables sorting by efficiency. Can be cahnged in the scoreboard panel. |
 | hud_scoreboard_efftype | 0/1 | Selects efficiency calculation formula.<br>**0**: Kills / Deaths<br>**1**: Kills / (Deaths + 1) (default) |
 | hud_scoreboard_effpercent | 0/1 | Sets whether or not efficiency will be displayed in percents |
-| hud_textvgui | 0/1 | Experimental option that redirects `pfnDrawString` and `pfnDrawCharacter` to vgui2::ISurface. That removes color blending from fonts but may draw charachters incorrectly. Requires game restart. |
+| hud_textvgui | 0/1 | Experimental option that redirects `pfnDrawString` and `pfnDrawCharacter` to vgui2::ISurface. That removes color blending from fonts but may draw characters incorrectly. Requires game restart. |
 | cl_enable_html_motd | 0/1 | Whether or not servers can send HTML MOTD to the client. |
 
 ### Misc
