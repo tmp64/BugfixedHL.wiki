@@ -1,5 +1,12 @@
 # Menu
-- TODO
+- [General](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#general)
+  - [CMake settings](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#cmake-settings)
+- [Build instructions](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#build-instructions)
+  - [Windows](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#windows)
+  - [Linux](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#linux)
+  - [macOS (not supported)](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#macos)
+- [Automatic deployment](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#automatic-deployment)
+- [Build scripts](https://github.com/tmp64/BugfixedHL/wiki/Building-guide#build-scripts)
 
 # General
 BugfixedHL uses CMake to generate build files for various platforms and IDEs.<br>
