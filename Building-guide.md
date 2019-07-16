@@ -12,27 +12,32 @@
 BugfixedHL uses CMake to generate build files for various platforms and IDEs.<br>
 The repository needs to be cloned *recursively* to fetch all submodules. GitHub's "Download ZIP" will not work correctly.
 
-## CMake settings
-- `USE_VGUI2` - configures whether or not VGUI2 and its UI elements should be enabled
-- `AUTO_DEPLOY` - whether or not built files should be copied to deployment paths. TODO
+## CMake options
+- `USE_VGUI2` - configures whether or not VGUI2 and its UI elements should be enabled.
+- `VGUI2_BUILD_4554` - disables some features (like SteamAPI or HTML) to support engine build 4554.
+- `AUTO_DEPLOY` - whether or not built files should be copied to deployment paths. See below for details.
+- `USE_UPDATER` - whether or not updater will be enabled. Requires libcURL (libcurl4-openssl-dev on Ubuntu).
+- GCC/Clang-only:
+  - `GCC_NO_OPTIMIZE` - disable all optimizations (-O0)
+  - `GCC_CHECK_FOR_UB` - enable run-time checks for undefined behavior (-fsanitize=address,undefined -fstack-protector)
 
 # Build instructions
 ## Windows
 ### Requirements
 - Windows 7 or newer
-- Visual Studio 2015 or newer
+- Visual Studio 2017 or newer
 - Git for Windows
 - CMake
 
 ### Steps
 1. Clone the repository using Git<br>
-   `git clone --recursively https://github.com/tmp64/BugfixedHL.git`
+   `git clone --recursive https://github.com/tmp64/BugfixedHL.git`
 2. Use CMake to generate build files for Visual Studio.<br>
    If you wish to use other IDE (e.g. Qt Creator or Visual Studio Code), you will have to build with MSVC++ compiler. GCC/MinGW/MSYS and others are not supported on Windows.
    - Use CMake GUI
      1. Set the source code location to \<repo root\>.
      2. Set the build directory to \<repo root\>/build<br>
-        *build\* directories are added to .gitignore.*
+        *build\* directories are ignored by Git.*
      3. Press "Configure" and set your Visual Studio version.
      4. Change settings however you like.
      5. Press "Configure" and "Generate".
@@ -51,11 +56,12 @@ The repository needs to be cloned *recursively* to fetch all submodules. GitHub'
 - CMake
 - C++14 compiler. Tested with GCC 7, Clang should work too.
 - `make`
-- `pathcelf` (see scripts/FixClientLibPath.sh for details)
+- `patchelf` (see scripts/FixClientLibPath.sh for details)
+- `libcurl-openssl-dev` if building with updater (you probably don't need it)
 
 ### Steps
 1. Clone the repository using Git<br>
-   `git clone --recursively https://github.com/tmp64/BugfixedHL.git`
+   `git clone --recursive https://github.com/tmp64/BugfixedHL.git`
 2. If your IDE supports CMake, use it. Otherwise, generate Makefiles using CMake.
    ```bash
    cd BugfixedHL
@@ -97,28 +103,24 @@ This is done by enabling `AUTO_DEPLOY` in CMake, creating PublishPath<something>
   - bugfixedapi_amxx.pdb (Windows only)
 
 # Build scripts
-There are some special build scripts that create release archives. All of them are named Make<something>Release.bat (Windows) or Make<something>Release.sh (Linux), create *build_auto_<something>* build directory, don't deploy and are required to be executed from <repo root>:
-```bash
-cd <repo_root>
-./scripts/MakeClientRelease.sh
+BugfixedHL has a cross-platform build script that can generate .zip archive with all necessary files.
+
+## Usage
+See help for details:
+```pwsh
+./scripts/BuildRelease.ps1 -Target Help
 ```
 
 ## Windows
 Requirements:
 - Git
-- Visual Studio
+- Visual Studio 2017 or 2019
 - CMake
-- 7-Zip
-
-Limitations:
-- Visual Studio and 7-Zip paths are hardcoded.
 
 ## Linux
 Requirements:
 - Git
 - CMake
-- `make`
-- `pathcelf` (see scripts/FixClientLibPath.sh for details)
-
-Limitations:
-- Works too perfectly :)
+- `ninja` (ninja-build package)
+- `patchelf`
+- PowerShell Core
