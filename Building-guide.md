@@ -76,7 +76,7 @@ macOS is not supported at the moment. You're on your own.
 
 # Automatic deployment
 BugfixedHL provides a way to automatically copy built libraries to necessary locations during development.<br>
-This is done by enabling `AUTO_DEPLOY` in CMake, creating PublishPath<something>.txt in \<repo root\>/scripts and filling it with paths where files should be copied to, one path per line.
+This is done by enabling `AUTO_DEPLOY` in CMake, creating PublishPath\<something\>.txt in \<repo root\>/scripts and filling it with paths where files should be copied to, one path per line.
 
 ### Client library
 - File name: PublishPathClient.txt
