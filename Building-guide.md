@@ -16,7 +16,7 @@ The repository needs to be cloned *recursively* to fetch all submodules. GitHub'
 - `USE_VGUI2` - configures whether or not VGUI2 and its UI elements should be enabled.
 - `VGUI2_BUILD_4554` - disables some features (like SteamAPI or HTML) to support engine build 4554.
 - `AUTO_DEPLOY` - whether or not built files should be copied to deployment paths. See below for details.
-- `USE_UPDATER` - whether or not updater will be enabled. Requires libcURL (libcurl4-openssl-dev on Ubuntu).
+- `USE_UPDATER` - whether or not updater will be enabled. Requires cURL library (libcurl4-openssl-dev on Ubuntu).
 - GCC/Clang-only:
   - `GCC_NO_OPTIMIZE` - disable all optimizations (-O0)
   - `GCC_CHECK_FOR_UB` - enable run-time checks for undefined behavior (-fsanitize=address,undefined -fstack-protector)
