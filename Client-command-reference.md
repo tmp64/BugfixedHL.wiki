@@ -1,12 +1,15 @@
 ## Menu
-- [Console commands](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#console-commands)
-- [Console variables](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#console-variables)
-  - [General](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#general)
-  - [HUD](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#hud)
-  - [Player models](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#player-models)
-  - [Snapshots and game results](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#snapshots-and-game-results)
-  - [VGUI2](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#vgui2)
-  - [Misc](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference#misc)
+- [Console commands](#console-commands)
+- [Console variables](#console-variables)
+  - [General](#general)
+  - [HUD](#hud)
+  - [Player models](#player-models)
+  - [Snapshots and game results](#snapshots-and-game-results)
+  - [VGUI2](#vgui2)
+  - [VGUI2 Scoreboard](#vgui2-scoreboard)
+  - [VGUI2 Chatbox](#vgui2-chatbox)
+  - [Custom crosshair](#custom-crosshair)
+  - [Misc](#misc)
 
 ## Console commands
 | Command | Arguments | Comment |
@@ -19,6 +22,8 @@
 | forcecolors | \<slot number or player name\> [top and bottom colors] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Top and bottom colors, for example "90 30" (could be used without quotes too). If specified, will be used for colors replacement on given player. If empty, will reset colors replacement. |
 | snapshot | - | If engine_snapshot_hook is 1 this command creates snapshots with customizable names and formats. By default screenshots are placed in /results/year-month/ folder in jpeg format. |
 | cl_messages_dump | - | Dumps currently registered user messages with their ids and lengths. Mostly needed for developers. |
+| update_check | - | Checks for new DLL updates. |
+| update_changelog | - | If an update was found, shows the changelog. |
 
 ## Console variables
 ### General
@@ -43,6 +48,7 @@
 | hud_nextmap | 0/1/2 | Enable/disable nextmap show in the hud on the map end.<br>**0** turn off nextmap show in hud.<br>**1** show nextmap for about 30 seconds starting from 60 till the end.<br>**2** show nextmap last 60 seconds of the map. |
 | hud_timer | 0/1/2/3 | Enable/disable show of timer in hud.<br>Timer has three modes:<br>**0** will turn timer off,<br>**1** will show time left on current map,<br>**2** will show time passed on current map,<br>**3** will show your PC local time.<br>Timer will get map time limit directly from server rules, so it will work on most servers.<br>It will not work on some servers where paranoid admins removed server rules.<br>Also it will not display left time if there is no time limit on server. |
 | hud_weapon | 0/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
+| hud_speedometer | 0/1 | Enable/disable the speedometer. |
 
 ### Player models
 | Variable | Values | Comment |
@@ -70,14 +76,43 @@
 
 | Variable | Values | Comment |
 | --- | --- | --- |
-| hud_scoreboard_mousebtn | 0/1/2 | Selects mouse button that shows the cursor.<br>**0**: none<br>**1**: MOUSE1 (default)<br>**2**: MOUSE2 |
-| hud_scoreboard_showavatars | 0/1 | Enables/disables avatars in the scoreboard. Default on. |
-| hud_scoreboard_showloss | 0/1 | Enables/disables loss value in the scoreboard. Default on. |
-| hud_scoreboard_effsort | 0/1 | Enables/disables sorting by efficiency. Can be cahnged in the scoreboard panel. |
-| hud_scoreboard_efftype | 0/1 | Selects efficiency calculation formula.<br>**0**: Kills / Deaths<br>**1**: Kills / (Deaths + 1) (default) |
-| hud_scoreboard_effpercent | 0/1 | Sets whether or not efficiency will be displayed in percents |
 | hud_textvgui | 0/1 | Experimental option that redirects `pfnDrawString` and `pfnDrawCharacter` to vgui2::ISurface. That removes color blending from fonts but may draw characters incorrectly. Requires game restart. |
 | cl_enable_html_motd | 0/1 | Whether or not servers can send HTML MOTD to the client. |
+
+### VGUI2 Scoreboard
+| Variable | Values | Comment |
+| --- | --- | --- |
+| hud_scoreboard_mousebtn | 0/**1**/2 | Selects mouse button that shows the cursor.<br>**0**: none<br>**1**: MOUSE1 (default)<br>**2**: MOUSE2 |
+| hud_scoreboard_showavatars | 0/**1** | Shows/hides avatars in the scoreboard. |
+| hud_scoreboard_showsteamid | 0/**1** | Shows/hides SteamIDs in the scoreboard. |
+| hud_scoreboard_showeff | 0/**1** | Shows/hides efficiency in the scoreboard. |
+| hud_scoreboard_effpercent | 0/**1** | Sets whether or not efficiency will be displayed in percents |
+| hud_scoreboard_efftype | 0/**1** | Selects efficiency calculation formula.<br>**0**: Kills / Deaths<br>**1**: Kills / (Deaths + 1) (default) |
+| hud_scoreboard_effsort | **0**/1 | Enables/disables sorting by efficiency. Can be cahnged in the scoreboard panel when mouse is active. |
+| hud_scoreboard_showloss | 0/**1** | Shows/hides loss value in the scoreboard. |
+| hud_scoreboard_size | **0**/1/2 | Changes how tall should scoreboard rows be.<br>**0**: automatic based on whether or not all players can fit on the screen. (default).<br>**1**: always large.<br>**2**: always compact. |
+| hud_scoreboard_spacing_normal | **0**/pixels | Height of rows for normal (large) mode. |
+| hud_scoreboard_spacing_compact | **0**/pixels | Height of rows for comapct mode. |
+
+### VGUI2 Chatbox
+| Variable | Values | Comment |
+| --- | --- | --- |
+| hud_saytext_time2 | seconds | How long should new chat messages stay on the screen. |
+| cl_mute_all_comms | 0/**1** | If 1, voice-muted players will also be muted in the chat. |
+
+### Custom crosshair
+| Variable | Values | Comment |
+| --- | --- | --- |
+| cl_crosshair_custom | **0**/1 | Use custom crosshair insted of default sprite one. |
+| cl_crosshair_red | 0-255 | Red component of crosshair color. |
+| cl_crosshair_green | 0-255 | Green component of crosshair color. |
+| cl_crosshair_blue | 0-255 | Blue component of crosshair color. |
+| cl_crosshair_gap | pixels | Gap between lines. |
+| cl_crosshair_size | pixels | Length of the lines. |
+| cl_crosshair_thickness | pixels | Width of the lines. |
+| cl_crosshair_outline_thickness | pixels | Thickness of the outline.<br>*VGUI2 builds only*. |
+| cl_crosshair_dot | 0/1 | Whether or not show a dot in the middle. |
+| cl_crosshair_t | 0/1 | If 1, changes crosshair from + to T. |
 
 ### Misc
 | Variable | Values | Comment |
@@ -85,5 +120,6 @@
 | engine_fix_fpsbug | 0/1 | Enable/disable fix of FPS bug in the engine. This will fix moving slowdown on certain FPS values. Default on. |
 | cl_messages_log | 0/1 | If 1 client will log user messages in console when it will receive them from server. Mostly needed for developers. |
 | con_say_color | "R G B" | Color for say messages displayed in console in RGB format. Default: "30 230 50" |
-| aghl_version | version string | Contains client library fersion in format MAJOR.MINOR.PATCH+COMMIT+M (e.g. `1.1.38+4b1409c+m` or `1.1+6964bb6` (for releases). Queryed by the server. |
+| aghl_version | version string | Contains client library fersion in format MAJOR.MINOR.PATCH+COMMIT+M (e.g. `1.1.38+4b1409c+m` or `1.1+6964bb6` (for releases)). Queryed by the server. |
 | aghl_supports | unsigned int | Contains bitfield of supported features by the client. Queryed by the server. See bugfixedapi/IBugfixedServer.h for details. |
+| cl_check_for_updates | 0/1 | Whether or not the client should automatically check for updates. |
