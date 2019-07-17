@@ -49,6 +49,7 @@
 | hud_timer | 0/1/2/3 | Enable/disable show of timer in hud.<br>Timer has three modes:<br>**0** will turn timer off,<br>**1** will show time left on current map,<br>**2** will show time passed on current map,<br>**3** will show your PC local time.<br>Timer will get map time limit directly from server rules, so it will work on most servers.<br>It will not work on some servers where paranoid admins removed server rules.<br>Also it will not display left time if there is no time limit on server. |
 | hud_weapon | 0/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
 | hud_speedometer | 0/1 | Enable/disable the speedometer. |
+| hud_saytext_oldpos | 0/1 | Moves chat back to the top of the screen. |
 
 ### Player models
 | Variable | Values | Comment |
@@ -99,6 +100,7 @@
 | --- | --- | --- |
 | hud_saytext_time2 | seconds | How long should new chat messages stay on the screen. |
 | cl_mute_all_comms | 0/**1** | If 1, voice-muted players will also be muted in the chat. |
+| hud_saytext_oldchat | **0**/1 | If 1, disables VGUI2 chatbox and enabled stock chat. |
 
 ### Custom crosshair
 | Variable | Values | Comment |
