@@ -1,0 +1,32 @@
+# Client
+## 1. Download the ZIP
+Go to the [Releases](https://github.com/tmp64/BugfixedHL/releases) or [AppVeyor](https://ci.appveyor.com/project/tmp64/bugfixedhl/branch/master) page. AppVeyor page contains latest development builds which may be unstable or may not work at all.
+
+There are 3 client versions for you to choose from:
+- **ClientVGUI2:** client DLL with VGUI2 UI elements. Supports latest Steam version.
+- **Client4554:** client DLL with VGUI2 UI elements for old engine build 4554. Use `version` command in the game console to find out your engine version.
+- **Client:** client DLL without VGUI2. Supports any engine build.
+## 2. Extract ZIP
+Extract contents of *"gamedir"* directory in the archive to *Half-Life/valve* directory. Overwrite any files if asked to.
+
+## 3. Configuration.
+This client DLL doesn't support engine raw input. Instead, it implements its own mouse input through DirectInput API.<br>
+Type this in the console:
+```
+m_rawinput 0
+m_input 2
+```
+
+Now you should visit [client command reference](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference) to find out which options can be changed.
+
+# Server
+## 1. Download the ZIP
+Go to the [Releases](https://github.com/tmp64/BugfixedHL/releases) or [AppVeyor](https://ci.appveyor.com/project/tmp64/bugfixedhl/branch/master) page. AppVeyor page contains latest development builds which may be unstable or may not work at all and should not be installed for production server.
+
+You need to download *Server* archive and *Amxx* archive if you want to access [Server API](https://github.com/tmp64/BugfixedHL/wiki/Server-API) through AMXX plugins.
+
+## 2. Extract ZIP
+Extract contents of *"gamedir"* directory in the archive to *Half-Life/valve* directory. Overwrite any files if asked to.
+
+## 3. Configuration.
+Visit [server command reference](https://github.com/tmp64/BugfixedHL/wiki/Server-command-reference) to find out which options can be changed.
