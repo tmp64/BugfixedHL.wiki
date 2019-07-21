@@ -67,7 +67,7 @@ The repository needs to be cloned *recursively* to fetch all submodules. GitHub'
    cd BugfixedHL
    mkdir build
    cd build
-   cmake -DUSE_VGUI2=1 -DAUTO_DEPLOY=1 ..
+   cmake -DUSE_VGUI2=1 -DAUTO_DEPLOY=1 -DCMAKE_TOOLCHAIN_FILE="../cmake/Linux32Toolchain.cmake" ..
    ```
 3. Now you can use `make` in build directory to build the libraries.
 
