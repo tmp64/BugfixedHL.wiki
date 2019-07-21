@@ -5,8 +5,9 @@ Bugfixed and Improved Half-Life Release (BugfixedHL for short) is a Half-Life mo
   - [Home page](https://github.com/tmp64/BugfixedHL/wiki)
   - [Building guide](https://github.com/tmp64/BugfixedHL/wiki/Building-guide)
 - **Client**
+  - [Screenshots](https://github.com/tmp64/BugfixedHL/wiki/Screenshots)
   - [Command reference](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference)
-  - [VGUI](https://github.com/tmp64/BugfixedHL/wiki/VGUI)
+  - [Details about VGUI and VGUI2](https://github.com/tmp64/BugfixedHL/wiki/VGUI)
 - **Server**
   - [Command reference](https://github.com/tmp64/BugfixedHL/wiki/Server-command-reference)
   - [Server API](https://github.com/tmp64/BugfixedHL/wiki/Server-API)
@@ -23,6 +24,7 @@ Bugfixed and Improved Half-Life Release (BugfixedHL for short) is a Half-Life mo
 - Automatic demo recording
 - New scoreboard and chatbox utilizing VGUI2 library
 - Unicode and HTML MOTD support (VGUI2 builds only, HTML requires server support)
+- Configurable custom crosshair (like in CS:GO)
 - And many-many-many bugfixes
 
 ## Server-side changes
