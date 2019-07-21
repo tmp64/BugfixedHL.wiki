@@ -3,6 +3,7 @@ Bugfixed and Improved Half-Life Release (BugfixedHL for short) is a Half-Life mo
 ## Navigation
 - **General**
   - [Home page](https://github.com/tmp64/BugfixedHL/wiki)
+  - [Installation guide](https://github.com/tmp64/BugfixedHL/wiki/Installation)
   - [Building guide](https://github.com/tmp64/BugfixedHL/wiki/Building-guide)
 - **Client**
   - [Screenshots](https://github.com/tmp64/BugfixedHL/wiki/Screenshots)
