@@ -30,3 +30,13 @@ Extract contents of *"gamedir"* directory in the archive to *Half-Life/valve* di
 
 ## 3. Configuration.
 Visit [server command reference](https://github.com/tmp64/BugfixedHL/wiki/Server-command-reference) to find out which options can be changed.
+
+## 4. CXXABI_1.3.8
+If you get a `CXXABI_1.3.8` error, you should try to delete *libstdc++.so.6* from the server root. That will make the server use *libstdc++.so.6* from the system, so make sure you have 32-bit libraries installed. 
+
+For Ubuntu/Debian:
+```bash
+dpkg --add-architecture i386
+apt update
+apt install libc6:i386 libstdc++6:i386
+```
