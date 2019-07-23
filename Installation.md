@@ -1,3 +1,6 @@
+- [Client](#Client)
+- [Server](#Server)
+
 # Client
 ## 1. Download the ZIP
 Go to the [Releases](https://github.com/tmp64/BugfixedHL/releases) or [AppVeyor](https://ci.appveyor.com/project/tmp64/bugfixedhl/branch/master) page. AppVeyor page contains latest development builds which may be unstable or may not work at all.
