@@ -1,0 +1,11 @@
+- **General**
+  - [Home page](https://github.com/tmp64/BugfixedHL/wiki)
+  - [Installation guide](https://github.com/tmp64/BugfixedHL/wiki/Installation)
+  - [Building guide](https://github.com/tmp64/BugfixedHL/wiki/Building-guide)
+- **Client**
+  - [Screenshots](https://github.com/tmp64/BugfixedHL/wiki/Screenshots)
+  - [Command reference](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference)
+  - [Details about VGUI and VGUI2](https://github.com/tmp64/BugfixedHL/wiki/VGUI)
+- **Server**
+  - [Command reference](https://github.com/tmp64/BugfixedHL/wiki/Server-command-reference)
+  - [Server API](https://github.com/tmp64/BugfixedHL/wiki/Server-API)
