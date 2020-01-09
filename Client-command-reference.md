@@ -50,6 +50,7 @@
 | hud_weapon | 0/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
 | hud_speedometer | 0/1 | Enable/disable the speedometer. |
 | hud_saytext_oldpos | 0/1 | Moves chat back to the top of the screen. |
+| cl_killsound | 0/1 | Play a sound when you get a kill |
 
 ### Player models
 | Variable | Values | Comment |
