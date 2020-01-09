@@ -33,6 +33,7 @@
 | cl_bunnyhop | 0/1 | Enable/disable client-side bunnyhop prediction. Remember that this is only prediction, real speed clamping is decided by server.<br>**0** max speed is clamped to 350 to prevent bunnyhop. This is default HL behaviour.<br>**1** (default) max speed is clamped to 2000, thus allowing bunnyhop.|
 | cl_jumptype | 0/1 | Switch decent jumping when issuing +jump action.<br>**0** default HLDM style. Jump command will be sent to the server immediately, so if it doesn't match the time when the floor is touched you will loose some speed.<br>**1** decent jump (default). You can issue +jump anytime before you fall, jump command will be send to the server when the floor is touched, so you will not loose any speed. |
 | m_input | 1/2 | Selects mouse input method.<br>**1** (default) mouse movement will be read from Windows cursor movement. This is default HL behavior.<br>**2** mouse movement will be read via DirectInput. This way Windows cursor acceleration feature will not affect mouse input, i.e. mouse acceleration from the system is ALWAYS OFF by this way, but can be turned ON and adjusted by m_customaccel... cvars. |
+| cl_killsound | 0/1 | Play a sound when you get a kill |
 
 ### HUD
 | Variable | Values | Comment |
@@ -50,7 +51,6 @@
 | hud_weapon | 0/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
 | hud_speedometer | 0/1 | Enable/disable the speedometer. |
 | hud_saytext_oldpos | 0/1 | Moves chat back to the top of the screen. |
-| cl_killsound | 0/1 | Play a sound when you get a kill |
 
 ### Player models
 | Variable | Values | Comment |
