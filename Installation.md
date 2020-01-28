@@ -10,17 +10,14 @@ There are 3 client versions for you to choose from:
 - **Client4554:** client DLL with VGUI2 UI elements for old engine build 4554. Use `version` command in the game console to find out your engine version.
 - **Client:** client DLL without VGUI2. Supports any engine build.
 ## 2. Extract ZIP
+> **Warning!** BugfixedHL will **replace** default *GameMenu.res* to add a button for Advanced options. Please back the file up or don't extract *gamedir/resource* directory.
+
 Extract contents of *"gamedir"* directory in the archive to *Half-Life/valve* directory. Overwrite any files if asked to.
 
 ## 3. Configuration.
-This client DLL doesn't support engine raw input. Instead, it implements its own mouse input through DirectInput API.<br>
-Type this in the console:
-```
-m_rawinput 0
-m_input 2
-```
+If you installed VGUI2 client, press "Advanced options" button on the main menu or type `gameui_open_adv_options` in the console to open the settings menu.
 
-Now you should visit [client command reference](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference) to find out which options can be changed.
+Otherwise, or if you didn't change the main menu, visit [client command reference](https://github.com/tmp64/BugfixedHL/wiki/Client-command-reference) to find out which options can be changed.
 
 # Server
 ## 1. Download the ZIP
