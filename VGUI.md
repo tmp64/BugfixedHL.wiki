@@ -16,7 +16,7 @@ It is used in those games for scoreboard, MOTD dialog and graphical menus (e.g. 
 ## VGUI2
 Was developed for Source and Steam and ported to GoldSrc for its Steam release in 2003.
 
-It is used in the game for GameUI, a library that contains console fialog and main game menu dialogs (New/Save/Load Game, Settings, UI for CS: Condition Zero), and in CS1.6 and CS:CZ for scoreboard, MOTD and graphical menus (that is, replaces VGUI1).
+It is used in the game for GameUI, a library that contains console dialog and main game menu dialogs (New/Save/Load Game, Settings, UI for CS: Condition Zero), and in CS1.6 and CS:CZ for scoreboard, MOTD and graphical menus (that is, replaces VGUI1).
 
 It overcomes all VGUI1 limitations stated above:
 - Documentation can be found on [Valve Developer Community](https://developer.valvesoftware.com/wiki/VGUI_Documentation).
