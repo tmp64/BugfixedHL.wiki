@@ -15,7 +15,6 @@
 | Command | Arguments | Comment |
 | --- | --- | --- |
 | +ljump | - | Issue long jump action to the server, that is +duck\|+jump combination<br>*Needs to be bound to a key.*|
-| +bhop | - | Issue +jump action when the floor is touched, it is issued at exact frame so you will not loose any speed if compared to other ways of doing bunny hop.<br>*Needs to be bound to a key.*|
 | about | - | Prints information about client library. |
 | customtimer | \<interval in seconds\> [timer number 1\|2] | This command will start countdown of custom timer from specified second to zero and will emit sound "bell" when timer will reach 0.<br>There are two undependent custom timers. If timer number isn't specified it is assumed 1. |
 | forcemodel | \<slot number or player name\> [model name] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Model name, if specified, will be used for model replacement on given player. If empty, will reset model replacement. |
@@ -78,7 +77,6 @@
 
 | Variable | Values | Comment |
 | --- | --- | --- |
-| hud_textvgui | 0/1 | Experimental option that redirects `pfnDrawString` and `pfnDrawCharacter` to vgui2::ISurface. That removes color blending from fonts but may draw characters incorrectly. Requires game restart. |
 | cl_enable_html_motd | 0/1 | Whether or not servers can send HTML MOTD to the client. |
 
 ### VGUI2 Scoreboard
@@ -99,7 +97,7 @@
 ### VGUI2 Chatbox
 | Variable | Values | Comment |
 | --- | --- | --- |
-| hud_saytext_time2 | seconds | How long should new chat messages stay on the screen. |
+| hud_saytext_time | seconds | How long should new chat messages stay on the screen. |
 | cl_mute_all_comms | 0/**1** | If 1, voice-muted players will also be muted in the chat. |
 | hud_saytext_oldchat | **0**/1 | If 1, disables VGUI2 chatbox and enabled stock chat. |
 
@@ -113,7 +111,7 @@
 | cl_crosshair_gap | pixels | Gap between lines. |
 | cl_crosshair_size | pixels | Length of the lines. |
 | cl_crosshair_thickness | pixels | Width of the lines. |
-| cl_crosshair_outline_thickness | pixels | Thickness of the outline.<br>*VGUI2 builds only*. |
+| cl_crosshair_outline_thickness | pixels | Thickness of the outline. |
 | cl_crosshair_dot | 0/1 | Whether or not show a dot in the middle. |
 | cl_crosshair_t | 0/1 | If 1, changes crosshair from + to T. |
 
